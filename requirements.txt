@@ -1,0 +1,8 @@
+openmim
+opencv-python
+numpy
+mediapipe
+mmpose
+mmdet
+mmengine
+mmcv
